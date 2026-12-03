@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Rimworld Animations 2.0: the hand, arm and knee props are tinted with the skin colour. Slime skin colour is plain
+	     white (the slime colour is painted in the body textures), so these props would be drawn white on slimes.
+	     Slimes get the same props with a fixed slime-coloured tint instead. -->
+
+	<!-- AnimationProp_Hand -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_Hand"]/alternateProps</xpath>
+		<match Class="PatchOperationInsert">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_Hand"]/alternateProps/li[1]</xpath>
+			<order>Prepend</order>
+			<value>
+					<li>
+						<test Class="Rimworld_Animations.PawnTest_Race">
+							<races>
+								<li>Rjw_Slime_Blue</li>
+							</races>
+						</test>
+						<props Class="Rimworld_Animations.PawnRenderNodeProperties_GraphicVariants">
+							<debugLabel>Hand</debugLabel>
+							<tagDef>RenderNodeTag_Hand</tagDef>
+							<absoluteTransform>True</absoluteTransform>
+							<parentTagDef>Root</parentTagDef>
+							<texPath>AnimationProps/Hand/Hand</texPath>
+							<useSkinShader>True</useSkinShader>
+							<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+							<colorType>Custom</colorType>
+							<color>(0.463,0.894,0.961)</color>
+						</props>
+					</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_Hand"]</xpath>
+			<value>
+				<alternateProps>
+						<li>
+							<test Class="Rimworld_Animations.PawnTest_Race">
+								<races>
+									<li>Rjw_Slime_Blue</li>
+								</races>
+							</test>
+							<props Class="Rimworld_Animations.PawnRenderNodeProperties_GraphicVariants">
+								<debugLabel>Hand</debugLabel>
+								<tagDef>RenderNodeTag_Hand</tagDef>
+								<absoluteTransform>True</absoluteTransform>
+								<parentTagDef>Root</parentTagDef>
+								<texPath>AnimationProps/Hand/Hand</texPath>
+								<useSkinShader>True</useSkinShader>
+								<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+								<colorType>Custom</colorType>
+								<color>(0.463,0.894,0.961)</color>
+							</props>
+						</li>
+				</alternateProps>
+			</value>
+		</nomatch>
+	</Operation>
+	<!-- AnimationProp_Knees -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_Knees"]/alternateProps</xpath>
+		<match Class="PatchOperationInsert">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_Knees"]/alternateProps/li[1]</xpath>
+			<order>Prepend</order>
+			<value>
+					<li>
+						<test Class="Rimworld_Animations.PawnTest_Race">
+							<races>
+								<li>Rjw_Slime_Blue</li>
+							</races>
+						</test>
+						<props Class="Rimworld_Animations.PawnRenderNodeProperties_BodyTypeVariants">
+							<debugLabel>Knees</debugLabel>
+							<tagDef>RenderNodeTag_Knees</tagDef>
+							<absoluteTransform>False</absoluteTransform>
+							<parentTagDef>Root</parentTagDef>
+							<overlayLayer>Head</overlayLayer>
+							<useSkinShader>True</useSkinShader>
+							<colorType>Custom</colorType>
+							<color>(0.463,0.894,0.961)</color>
+							<baseLayer>95</baseLayer>
+							<bodyTypeVariantsDef>
+							<li>
+							<bodyType>Female</bodyType>
+							<texPathVariantsDef>TexPathVariants_Knees</texPathVariantsDef>
+							</li>
+							</bodyTypeVariantsDef>
+						</props>
+					</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_Knees"]</xpath>
+			<value>
+				<alternateProps>
+						<li>
+							<test Class="Rimworld_Animations.PawnTest_Race">
+								<races>
+									<li>Rjw_Slime_Blue</li>
+								</races>
+							</test>
+							<props Class="Rimworld_Animations.PawnRenderNodeProperties_BodyTypeVariants">
+								<debugLabel>Knees</debugLabel>
+								<tagDef>RenderNodeTag_Knees</tagDef>
+								<absoluteTransform>False</absoluteTransform>
+								<parentTagDef>Root</parentTagDef>
+								<overlayLayer>Head</overlayLayer>
+								<useSkinShader>True</useSkinShader>
+								<colorType>Custom</colorType>
+								<color>(0.463,0.894,0.961)</color>
+								<baseLayer>95</baseLayer>
+								<bodyTypeVariantsDef>
+								<li>
+								<bodyType>Female</bodyType>
+								<texPathVariantsDef>TexPathVariants_Knees</texPathVariantsDef>
+								</li>
+								</bodyTypeVariantsDef>
+							</props>
+						</li>
+				</alternateProps>
+			</value>
+		</nomatch>
+	</Operation>
+	<!-- AnimationProp_Arms -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_Arms"]/alternateProps</xpath>
+		<match Class="PatchOperationInsert">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_Arms"]/alternateProps/li[1]</xpath>
+			<order>Prepend</order>
+			<value>
+					<li>
+						<test Class="Rimworld_Animations.PawnTest_Race">
+							<races>
+								<li>Rjw_Slime_Blue</li>
+							</races>
+						</test>
+						<props Class="Rimworld_Animations.PawnRenderNodeProperties_BodyTypeVariants">
+							<debugLabel>Arms</debugLabel>
+							<tagDef>RenderNodeTag_Knees</tagDef>
+							<absoluteTransform>False</absoluteTransform>
+							<parentTagDef>Root</parentTagDef>
+							<useSkinShader>True</useSkinShader>
+							<colorType>Custom</colorType>
+							<color>(0.463,0.894,0.961)</color>
+							<overlayLayer>Body</overlayLayer>
+							<baseLayer>-1</baseLayer>
+							<bodyTypeVariantsDef>
+							<li>
+							<bodyType>Female</bodyType>
+							<texPathVariantsDef>TexPathVariants_Arms</texPathVariantsDef>
+							</li>
+							</bodyTypeVariantsDef>
+						</props>
+					</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_Arms"]</xpath>
+			<value>
+				<alternateProps>
+						<li>
+							<test Class="Rimworld_Animations.PawnTest_Race">
+								<races>
+									<li>Rjw_Slime_Blue</li>
+								</races>
+							</test>
+							<props Class="Rimworld_Animations.PawnRenderNodeProperties_BodyTypeVariants">
+								<debugLabel>Arms</debugLabel>
+								<tagDef>RenderNodeTag_Knees</tagDef>
+								<absoluteTransform>False</absoluteTransform>
+								<parentTagDef>Root</parentTagDef>
+								<useSkinShader>True</useSkinShader>
+								<colorType>Custom</colorType>
+								<color>(0.463,0.894,0.961)</color>
+								<overlayLayer>Body</overlayLayer>
+								<baseLayer>-1</baseLayer>
+								<bodyTypeVariantsDef>
+								<li>
+								<bodyType>Female</bodyType>
+								<texPathVariantsDef>TexPathVariants_Arms</texPathVariantsDef>
+								</li>
+								</bodyTypeVariantsDef>
+							</props>
+						</li>
+				</alternateProps>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>

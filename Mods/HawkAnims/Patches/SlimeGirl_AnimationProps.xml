@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Hawkeye32's RJW Animations: the hand, arm and knee props are tinted with the skin colour. Slime skin colour is plain
+	     white (the slime colour is painted in the body textures), so these props would be drawn white on slimes.
+	     Slimes get the same props with a fixed slime-coloured tint instead. -->
+
+	<!-- AnimationProp_HandSt -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_HandSt"]/alternateProps</xpath>
+		<match Class="PatchOperationInsert">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_HandSt"]/alternateProps/li[1]</xpath>
+			<order>Prepend</order>
+			<value>
+					<li>
+						<test Class="Rimworld_Animations.PawnTest_Race">
+							<races>
+								<li>Rjw_Slime_Blue</li>
+							</races>
+						</test>
+						<props Class="Rimworld_Animations.PawnRenderNodeProperties_GraphicVariants">
+							<debugLabel>AnimProp_HandSt</debugLabel>
+							<tagDef>RenderNodeTag_HandSt</tagDef>
+							<nodeClass>Rimworld_Animations.PawnRenderNode_GraphicVariants</nodeClass>
+							<workerClass >Rimworld_Animations.PawnRenderNodeWorker_GraphicVariants</workerClass >
+							<parentTagDef>Body</parentTagDef>
+							<texPath>AnimationProps/Hand/Hand</texPath>
+							<overlayLayer>Head</overlayLayer>
+							<baseLayer>80</baseLayer>
+							<colorType>Custom</colorType>
+							<color>(0.463,0.894,0.961)</color>
+							<useSkinShader>True</useSkinShader>
+							<propOffsetDef>PropOffsetDef_HandSt1</propOffsetDef>
+						</props>
+					</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_HandSt"]</xpath>
+			<value>
+				<alternateProps>
+						<li>
+							<test Class="Rimworld_Animations.PawnTest_Race">
+								<races>
+									<li>Rjw_Slime_Blue</li>
+								</races>
+							</test>
+							<props Class="Rimworld_Animations.PawnRenderNodeProperties_GraphicVariants">
+								<debugLabel>AnimProp_HandSt</debugLabel>
+								<tagDef>RenderNodeTag_HandSt</tagDef>
+								<nodeClass>Rimworld_Animations.PawnRenderNode_GraphicVariants</nodeClass>
+								<workerClass >Rimworld_Animations.PawnRenderNodeWorker_GraphicVariants</workerClass >
+								<parentTagDef>Body</parentTagDef>
+								<texPath>AnimationProps/Hand/Hand</texPath>
+								<overlayLayer>Head</overlayLayer>
+								<baseLayer>80</baseLayer>
+								<colorType>Custom</colorType>
+								<color>(0.463,0.894,0.961)</color>
+								<useSkinShader>True</useSkinShader>
+								<propOffsetDef>PropOffsetDef_HandSt1</propOffsetDef>
+							</props>
+						</li>
+				</alternateProps>
+			</value>
+		</nomatch>
+	</Operation>
+	<!-- AnimationProp_HandSt2 -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_HandSt2"]/alternateProps</xpath>
+		<match Class="PatchOperationInsert">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_HandSt2"]/alternateProps/li[1]</xpath>
+			<order>Prepend</order>
+			<value>
+					<li>
+						<test Class="Rimworld_Animations.PawnTest_Race">
+							<races>
+								<li>Rjw_Slime_Blue</li>
+							</races>
+						</test>
+						<props Class="Rimworld_Animations.PawnRenderNodeProperties_GraphicVariants">
+							<debugLabel>AnimProp_HandSt2</debugLabel>
+							<tagDef>RenderNodeTag_HandSt2</tagDef>
+							<nodeClass>Rimworld_Animations.PawnRenderNode_GraphicVariants</nodeClass>
+							<workerClass >Rimworld_Animations.PawnRenderNodeWorker_GraphicVariants</workerClass >
+							<parentTagDef>Body</parentTagDef>
+							<texPath>AnimationProps/Hand/Hand2</texPath>
+							<overlayLayer>Head</overlayLayer>
+							<baseLayer>80</baseLayer>
+							<colorType>Custom</colorType>
+							<color>(0.463,0.894,0.961)</color>
+							<useSkinShader>True</useSkinShader>
+							<propOffsetDef>PropOffsetDef_HandSt2</propOffsetDef>
+						</props>
+					</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_HandSt2"]</xpath>
+			<value>
+				<alternateProps>
+						<li>
+							<test Class="Rimworld_Animations.PawnTest_Race">
+								<races>
+									<li>Rjw_Slime_Blue</li>
+								</races>
+							</test>
+							<props Class="Rimworld_Animations.PawnRenderNodeProperties_GraphicVariants">
+								<debugLabel>AnimProp_HandSt2</debugLabel>
+								<tagDef>RenderNodeTag_HandSt2</tagDef>
+								<nodeClass>Rimworld_Animations.PawnRenderNode_GraphicVariants</nodeClass>
+								<workerClass >Rimworld_Animations.PawnRenderNodeWorker_GraphicVariants</workerClass >
+								<parentTagDef>Body</parentTagDef>
+								<texPath>AnimationProps/Hand/Hand2</texPath>
+								<overlayLayer>Head</overlayLayer>
+								<baseLayer>80</baseLayer>
+								<colorType>Custom</colorType>
+								<color>(0.463,0.894,0.961)</color>
+								<useSkinShader>True</useSkinShader>
+								<propOffsetDef>PropOffsetDef_HandSt2</propOffsetDef>
+							</props>
+						</li>
+				</alternateProps>
+			</value>
+		</nomatch>
+	</Operation>
+	<!-- AnimationProp_HandSt3 -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_HandSt3"]/alternateProps</xpath>
+		<match Class="PatchOperationInsert">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_HandSt3"]/alternateProps/li[1]</xpath>
+			<order>Prepend</order>
+			<value>
+					<li>
+						<test Class="Rimworld_Animations.PawnTest_Race">
+							<races>
+								<li>Rjw_Slime_Blue</li>
+							</races>
+						</test>
+						<props Class="Rimworld_Animations.PawnRenderNodeProperties_GraphicVariants">
+							<debugLabel>AnimProp_HandSt3</debugLabel>
+							<tagDef>RenderNodeTag_HandSt3</tagDef>
+							<nodeClass>Rimworld_Animations.PawnRenderNode_GraphicVariants</nodeClass>
+							<workerClass >Rimworld_Animations.PawnRenderNodeWorker_GraphicVariants</workerClass >
+							<parentTagDef>Body</parentTagDef>
+							<texPath>AnimationProps/Hand/Hand2</texPath>
+							<overlayLayer>Head</overlayLayer>
+							<baseLayer>80</baseLayer>
+							<colorType>Custom</colorType>
+							<color>(0.463,0.894,0.961)</color>
+							<useSkinShader>True</useSkinShader>
+							<propOffsetDef>PropOffsetDef_HandSt2</propOffsetDef>
+							<absoluteTransform>True</absoluteTransform>
+						</props>
+					</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/Rimworld_Animations.AnimationPropDef[defName="AnimationProp_HandSt3"]</xpath>
+			<value>
+				<alternateProps>
+						<li>
+							<test Class="Rimworld_Animations.PawnTest_Race">
+								<races>
+									<li>Rjw_Slime_Blue</li>
+								</races>
+							</test>
+							<props Class="Rimworld_Animations.PawnRenderNodeProperties_GraphicVariants">
+								<debugLabel>AnimProp_HandSt3</debugLabel>
+								<tagDef>RenderNodeTag_HandSt3</tagDef>
+								<nodeClass>Rimworld_Animations.PawnRenderNode_GraphicVariants</nodeClass>
+								<workerClass >Rimworld_Animations.PawnRenderNodeWorker_GraphicVariants</workerClass >
+								<parentTagDef>Body</parentTagDef>
+								<texPath>AnimationProps/Hand/Hand2</texPath>
+								<overlayLayer>Head</overlayLayer>
+								<baseLayer>80</baseLayer>
+								<colorType>Custom</colorType>
+								<color>(0.463,0.894,0.961)</color>
+								<useSkinShader>True</useSkinShader>
+								<propOffsetDef>PropOffsetDef_HandSt2</propOffsetDef>
+								<absoluteTransform>True</absoluteTransform>
+							</props>
+						</li>
+				</alternateProps>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>

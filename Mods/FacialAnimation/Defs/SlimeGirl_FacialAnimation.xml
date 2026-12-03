@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- Faceless slime head. Because it targets the slime race, Facial Animation uses it as the
+	     ONLY head type for slimes. The face parts drawn on it are the slime ones of
+	     SlimeGirl_FaceParts.xml; animations stay the generic ones. Map/Cutout keeps the painted colours (slime skin colour is plain white).
+	     The head is drawn lower (and further back in profile) inside the texture so that its face
+	     sits where Facial Animation draws the human face parts; the offsets below put it back. -->
+	<FacialAnimation.HeadTypeDef>
+		<defName>SGFA_SlimeHead</defName>
+		<texPath>SlimeFA/Heads/Slime</texPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/Cutout</shader>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>1</probability>
+	</FacialAnimation.HeadTypeDef>
+
+	<!-- No skin overlay (crow's feet, freckles...) on slimes: their only skin type is an empty one. -->
+	<FacialAnimation.SkinTypeDef>
+		<defName>SGFA_SlimeSkinNone</defName>
+		<texPath>SlimeFA/Skins/None</texPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/Transparent</shader>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>1</probability>
+	</FacialAnimation.SkinTypeDef>
+
+	<!-- Slimes have no eye body parts: Facial Animation needs a body part for each eye (it reads its
+	     efficiency to open/close the eye), so both eyes use the head (see the customLabel patch). -->
+	<FacialAnimation.FaceAdjustmentDef>
+		<defName>SGFA_SlimeFaceAdjustment</defName>
+		<RaceName>Rjw_Slime_Blue</RaceName>
+		<Size>(1.5,1.5)</Size>
+		<RightEyeLabel>head</RightEyeLabel>
+		<LeftEyeLabel>head</LeftEyeLabel>
+		<!-- Compensates the shift of the head inside its texture. FA's base head mesh is 1 cell, so with
+		     Size 1.5 the 1024 px texture covers 1.5 cells; offsets are in cells and are not scaled by Size. -->
+		<OffsetSouth>(0,0.105)</OffsetSouth>
+		<OffsetNorth>(0,0.105)</OffsetNorth>
+		<OffsetEast>(-0.089,0.069)</OffsetEast>
+		<OffsetWest>(0.089,0.069)</OffsetWest>
+	</FacialAnimation.FaceAdjustmentDef>
+
+</Defs>

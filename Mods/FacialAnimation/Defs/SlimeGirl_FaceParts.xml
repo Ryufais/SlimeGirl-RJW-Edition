@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- Slime eyes, painted in the style of the original slime head. One eye type per iris colour: the
+	     first (blue-gray) is the default for new slimes; the others have probability 0, so they are never
+	     rolled but can be picked per pawn in the Facial Animation tab (Eye) or with Character Editor.
+	     The iris is painted in colour, so the eye colour is white (no tint). -->
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_BlueGray</defName>
+		<label>slime eyes (blue-gray)</label>
+		<texPath>SlimeFA/Eyes/BlueGray</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>1</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Aqua</defName>
+		<label>slime eyes (aqua)</label>
+		<texPath>SlimeFA/Eyes/Aqua</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Sky</defName>
+		<label>slime eyes (sky blue)</label>
+		<texPath>SlimeFA/Eyes/Sky</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Sapphire</defName>
+		<label>slime eyes (sapphire)</label>
+		<texPath>SlimeFA/Eyes/Sapphire</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Abyss</defName>
+		<label>slime eyes (abyss)</label>
+		<texPath>SlimeFA/Eyes/Abyss</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Seafoam</defName>
+		<label>slime eyes (seafoam)</label>
+		<texPath>SlimeFA/Eyes/Seafoam</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Emerald</defName>
+		<label>slime eyes (emerald)</label>
+		<texPath>SlimeFA/Eyes/Emerald</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Amethyst</defName>
+		<label>slime eyes (amethyst)</label>
+		<texPath>SlimeFA/Eyes/Amethyst</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Lavender</defName>
+		<label>slime eyes (lavender)</label>
+		<texPath>SlimeFA/Eyes/Lavender</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_RoseQuartz</defName>
+		<label>slime eyes (rose quartz)</label>
+		<texPath>SlimeFA/Eyes/RoseQuartz</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Ruby</defName>
+		<label>slime eyes (ruby)</label>
+		<texPath>SlimeFA/Eyes/Ruby</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Amber</defName>
+		<label>slime eyes (amber)</label>
+		<texPath>SlimeFA/Eyes/Amber</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+	<FacialAnimation.EyeballTypeDef>
+		<defName>SGFA_SlimeEye_Silver</defName>
+		<label>slime eyes (silver)</label>
+		<texPath>SlimeFA/Eyes/Silver</texPath>
+		<altMaskPath>SlimeFA/Eyes/Common</altMaskPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/CutoutSkinOverlay</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>0</probability>
+	</FacialAnimation.EyeballTypeDef>
+
+	<!-- Eyelids with the heavy dark lashes of the original slime face (open, half-closed, closed) and the sclera. -->
+	<FacialAnimation.LidTypeDef>
+		<defName>SGFA_SlimeLids</defName>
+		<label>slime eyelids</label>
+		<texPath>SlimeFA/Lids/Slime</texPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/Transparent</shader>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>1</probability>
+	</FacialAnimation.LidTypeDef>
+
+	<!-- Thin dark-blue brows (normal, flat, angled, s-shaped). -->
+	<FacialAnimation.BrowTypeDef>
+		<defName>SGFA_SlimeBrows</defName>
+		<label>slime brows</label>
+		<texPath>SlimeFA/Brows/Slime</texPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/Transparent</shader>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>1</probability>
+	</FacialAnimation.BrowTypeDef>
+
+	<!-- Small blue mouth of the original slime face, with all Facial Animation mouth shapes. -->
+	<FacialAnimation.MouthTypeDef>
+		<defName>SGFA_SlimeMouth</defName>
+		<label>slime mouth</label>
+		<texPath>SlimeFA/Mouth/Slime</texPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/Transparent</shader>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>1</probability>
+	</FacialAnimation.MouthTypeDef>
+
+	<!-- Watery tears. -->
+	<FacialAnimation.LidOptionTypeDef>
+		<defName>SGFA_SlimeLidOptions</defName>
+		<label>slime tears</label>
+		<texPath>SlimeFA/LidOptions/Slime</texPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/Transparent</shader>
+		<minColor>RGB(1,1,1)</minColor>
+		<maxColor>RGB(1,1,1)</maxColor>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>1</probability>
+	</FacialAnimation.LidOptionTypeDef>
+
+	<!-- Cheerful blush and gloomy shadow, in slime colours. -->
+	<FacialAnimation.EmotionTypeDef>
+		<defName>SGFA_SlimeEmotions</defName>
+		<label>slime emotions</label>
+		<texPath>SlimeFA/Emotions/Slime</texPath>
+		<raceName>Rjw_Slime_Blue</raceName>
+		<shader>Map/Transparent</shader>
+		<enableUnisexTexPath>True</enableUnisexTexPath>
+		<probability>1</probability>
+	</FacialAnimation.EmotionTypeDef>
+
+</Defs>

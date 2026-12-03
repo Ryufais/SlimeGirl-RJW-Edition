@@ -10,7 +10,12 @@
 	</supportedVersions>
 	<packageId>RS.SL</packageId>
 	<modVersion IgnoreIfNoMatchingField="True">2.0.7.2</modVersion>
-	<description>Slime girl race for RJW</description>
+	<description>Slime girl race for RJW
+
+Optional compatibility (loaded only when the other mod is active, no new requirement):
+- [NL] Facial Animation: animated slime face (eyes, blinking, brows, mouths, tears, emotions) painted in the style of the slime head. Iris colour is blue-gray by default; 12 more colours can be picked per pawn as Facial Animation eye types.
+- Rimworld Animations 2.0 and Hawkeye32's RJW Animations: hand, arm and knee props are slime-coloured instead of white.
+- Sized Apparel: breast bounce during sex.</description>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>
