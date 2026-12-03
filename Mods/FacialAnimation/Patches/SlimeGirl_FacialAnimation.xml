@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Give the slime race the same Facial Animation components as humans
+	     ([NL] Facial Animation + Experimentals). Adds a <comps> node first if the race has none. -->
+	<Operation Class="PatchOperationSequence">
+		<success>Always</success>
+		<operations>
+			<li Class="PatchOperationConditional">
+				<xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Rjw_Slime_Blue"]/comps</xpath>
+				<nomatch Class="PatchOperationAdd">
+					<xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Rjw_Slime_Blue"]</xpath>
+					<value>
+						<comps />
+					</value>
+				</nomatch>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Rjw_Slime_Blue"]/comps</xpath>
+				<value>
+					<li><compClass>FacialAnimation.DrawFaceGraphicsComp</compClass></li>
+					<li><compClass>FacialAnimation.HeadControllerComp</compClass></li>
+					<li><compClass>FacialAnimation.EyeballControllerComp</compClass></li>
+					<li><compClass>FacialAnimation.LidControllerComp</compClass></li>
+					<li><compClass>FacialAnimation.BrowControllerComp</compClass></li>
+					<li><compClass>FacialAnimation.MouthControllerComp</compClass></li>
+					<li><compClass>FacialAnimation.SkinControllerComp</compClass></li>
+					<li><compClass>FacialAnimation.LidOptionControllerComp</compClass></li>
+					<li><compClass>FacialAnimation.EmotionControllerComp</compClass></li>
+					<li><compClass>FacialAnimation.FacialAnimationControllerComp</compClass></li>
+				</value>
+			</li>
+		</operations>
+	</Operation>
+
+	<!-- Facial Animation finds each eye by the custom label of a body part ("right eye", "left eye")
+	     and fails when none matches. Slimes have no eyes, so both eyes use the head: give the head
+	     record the custom label "head" (same text as its normal label, so nothing changes in game). -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/BodyDef[defName="SlimeBody"]/corePart/parts/li[def="SlimeHead"]/customLabel</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/BodyDef[defName="SlimeBody"]/corePart/parts/li[def="SlimeHead"]</xpath>
+			<value>
+				<customLabel>head</customLabel>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>
